@@ -1,5 +1,5 @@
 
-<h1 align="center">📡 Morse Code — Binary Tree</h1>
+<h1 align="center">Morse Code — Binary Tree</h1>
 
 <p align="center">
   Decodificador de Código Morse com Árvore Binária
@@ -24,7 +24,7 @@
 
 ---
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 O Morse Code — Binary Tree é uma aplicação desktop
 desenvolvida no quarto semestre do curso de Engenharia
@@ -47,7 +47,7 @@ interfaces gráficas e processamento de áudio.
 
 ---
 
-## 🎯 Objetivos
+## Objetivos
 
 - Compreender estruturas de dados não lineares.
 - Implementar uma árvore binária para representar
@@ -64,9 +64,9 @@ interfaces gráficas e processamento de áudio.
 
 ---
 
-## ⚙️ Funcionalidades
+## Funcionalidades
 
-### 🌳 Construção da árvore binária
+### Construção da árvore binária
 
 - Inserção das 26 letras do alfabeto.
 - Organização dos caracteres conforme o Código Morse.
@@ -75,7 +75,7 @@ interfaces gráficas e processamento de áudio.
 - Criação dinâmica de nós.
 - Cálculo recursivo da altura da árvore.
 
-### 🔤 Decodificação de Código Morse
+### Decodificação de Código Morse
 
 - Entrada de sequências pelo usuário.
 - Identificação de letras por meio de pontos e traços.
@@ -86,7 +86,7 @@ interfaces gráficas e processamento de áudio.
   caractere `?`.
 - Exibição do resultado na interface e no console.
 
-### 🖥️ Interface gráfica
+### Interface gráfica
 
 - Campo de entrada de Código Morse.
 - Botão de decodificação.
@@ -95,7 +95,7 @@ interfaces gráficas e processamento de áudio.
 - Representação gráfica da árvore binária.
 - Área de visualização com suporte à rolagem.
 
-### 🔊 Reprodução sonora
+### Reprodução sonora
 
 - Geração de sinais sonoros utilizando Java Sound.
 - Reprodução de pontos com duração curta.
@@ -107,7 +107,7 @@ interfaces gráficas e processamento de áudio.
 
 ---
 
-## 🧠 Fundamentação teórica
+## Fundamentação teórica
 
 ### Código Morse
 
@@ -168,7 +168,7 @@ caractere correspondente à sequência informada.
 
 ---
 
-## 📋 Alfabeto em Código Morse
+## Alfabeto em Código Morse
 
 | Letra | Morse | Letra | Morse |
 |:-----:|:-----:|:-----:|:-----:|
@@ -191,7 +191,7 @@ não incluindo números ou sinais de pontuação.
 
 ---
 
-## 💻 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
 |------------|------------|
@@ -210,7 +210,7 @@ configuradas no Maven para suporte a testes.
 
 ---
 
-## 🏗️ Estrutura e organização do código
+## Estrutura e organização do código
 
 A implementação principal está concentrada na
 classe TreeVisualizer, que reúne a interface,
@@ -248,7 +248,7 @@ de TreeVisualizer.
 
 ---
 
-## 🔄 Fluxo de funcionamento
+## Fluxo de funcionamento
 
 ```text
 Inicialização da aplicação
@@ -280,7 +280,7 @@ Entrada do usuário
 
 ---
 
-## 🔊 Processamento de áudio
+## Processamento de áudio
 
 A reprodução do Código Morse é realizada
 utilizando a biblioteca Java Sound.
@@ -312,7 +312,7 @@ utilizando Platform.runLater().
 
 ---
 
-## 📂 Estrutura do repositório
+## Estrutura do repositório
 
 ```text
 morse-code-binary-tree/
@@ -344,7 +344,7 @@ morse-code-binary-tree/
 
 ---
 
-## 🚀 Como executar o projeto
+## Como executar o projeto
 
 ### Pré-requisitos
 
@@ -395,7 +395,7 @@ XAMPP ou servidor web.
 
 ---
 
-## 🧪 Exemplos de utilização
+## Exemplos de utilização
 
 ### Exemplo 01 — SOS
 
@@ -486,7 +486,7 @@ de acordo com a lógica de decodificação implementada.
 
 ---
 
-## 📊 Complexidade algorítmica
+## Complexidade algorítmica
 
 | Operação | Complexidade |
 |----------|--------------|
@@ -508,7 +508,7 @@ pelos símbolos do Código Morse.
 
 ---
 
-## 📚 Aprendizados adquiridos
+## Aprendizados adquiridos
 
 - Estruturas de dados não lineares.
 - Árvores binárias.
@@ -529,7 +529,7 @@ pelos símbolos do Código Morse.
 
 ---
 
-## 🎓 Contexto acadêmico
+##  Contexto acadêmico
 
 | Informação | Descrição |
 |------------|-----------|
@@ -540,9 +540,6 @@ pelos símbolos do Código Morse.
 | Período | 4º semestre |
 | Ano letivo | 2026/2 |
 | Professora | Lisiane Reips |
-| Carga horária | 80 horas-aula |
-| Avaliação | TDE 02 — Código Morse |
-| Resultado de aprendizagem | RA2 — Listas não lineares |
 
 ### Resultado de aprendizagem — RA2
 
@@ -557,24 +554,7 @@ de dados.
 
 ---
 
-## 🔮 Possíveis melhorias futuras
-
-- Implementar a conversão de texto para Código Morse.
-- Adicionar suporte a números e pontuação.
-- Destacar visualmente o caminho percorrido na árvore.
-- Permitir o ajuste da velocidade do áudio.
-- Permitir a interrupção da reprodução sonora.
-- Aprimorar a identidade visual da aplicação.
-- Adicionar histórico de conversões.
-- Implementar testes unitários automatizados.
-- Aprimorar a validação das sequências.
-- Separar as responsabilidades da interface,
-  estrutura de dados e processamento de áudio
-  em classes específicas.
-
----
-
-## 📖 Referências
+## Referências
 
 - Materiais didáticos da disciplina.
 - Código-base TreeVisualizer.java disponibilizado
@@ -585,27 +565,6 @@ de dados.
 
 ---
 
-## 👩‍💻 Desenvolvimento
-
-Projeto acadêmico disponibilizado no portfólio
-de **Geovanna Vitória**, estudante de Engenharia
-de Software.
-
----
-
-## 📌 Observações
-
-Este projeto foi desenvolvido para fins educacionais,
-com o objetivo de aplicar conhecimentos de estruturas
-de dados e desenvolvimento de software.
-
-A documentação para o portfólio contou com apoio
-do ChatGPT na organização visual, descrição das
-funcionalidades e estruturação do README.md,
-com base nos arquivos do projeto existente.
-
----
-
 <p align="center">
-  📡 Transformando sinais em conhecimento por meio da tecnologia.
+  Transformando sinais em conhecimento por meio da tecnologia.
 </p>
